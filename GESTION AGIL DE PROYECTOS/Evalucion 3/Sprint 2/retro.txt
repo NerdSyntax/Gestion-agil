@@ -1,0 +1,14 @@
+retroalimentacion
+
+ubicacion de las bodegas definir el destino de las bodegas el usuario no debe escribir
+
+Rol de usuario: empleado de planta pasaralo almacenista
+
+restriccion del precio en los roles
+
+Activacion de fecha de venc depene del producto
+
+Avisar a compras el stock bajos 
+
+Estimacion de precio para el proyecto
+
